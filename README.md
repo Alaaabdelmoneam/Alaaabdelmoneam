@@ -6,11 +6,10 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=alaaabdelmoneam&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://github-profile-trophy.vercel.app/?username=alaaabdelmoneam&row=1&column=5&margin=w&theme=dracula" alt="GitHub Trophies" />
 </p>
 
 <p align="center">
-  I specialize in building robust, scalable automated test frameworks and ensuring software reliability across UI, API, and Mobile platforms. I'm passionate about breaking things to make them better! 🔨
+  I specialize in building robust, scalable automated test frameworks and ensuring software reliability across UI, API, and Mobile platforms. I'm passionate about breaking things to make them better! [...]
 </p>
 
 ---
@@ -40,13 +39,13 @@
     <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="45" height="45"/>
   </a>
   <a href="https://cucumber.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cucumber/cucumber-plain.svg" alt="Cucumber" width="45" height="45"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cucumber/cucumber-original.svg" alt="Cucumber" width="45" height="45"/>
   </a>
   <a href="https://appium.io/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/appium/appium-icon.svg" alt="Appium" width="45" height="45"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/appium/appium-original.svg" alt="Appium" width="45" height="45"/>
   </a>
   <a href="https://jmeter.apache.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original.svg" alt="JMeter" width="45" height="45"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jmeter/jmeter-original.svg" alt="JMeter" width="45" height="45"/>
   </a>
   <a href="https://www.atlassian.com/software/jira" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/atlassian_jira/atlassian_jira-icon.svg" alt="Jira" width="45" height="45"/>
@@ -120,9 +119,9 @@
 
 ## 🔥 Featured Projects
 
-- 🧪 **[RestAssuredFramework](https://github.com/Alaaabdelmoneam/RestAssuredFramework)** — Production-ready API test automation framework built with Java, REST Assured, TestNG, and Allure. Features comprehensive API testing, data-driven testing, and detailed reporting.
+- 🧪 **[RestAssuredFramework](https://github.com/Alaaabdelmoneam/RestAssuredFramework)** — Production-ready API test automation framework built with Java, REST Assured, TestNG, and Allure. Feature[...]
 
-- 🤖 **[Selenium WebDriver Automation](https://github.com/Alaaabdelmoneam)** — Enterprise-grade UI automation frameworks using Selenium WebDriver with Page Object Model pattern, BDD implementation with Cucumber, and CI/CD integration.
+- 🤖 **[Selenium WebDriver Automation](https://github.com/Alaaabdelmoneam)** — Enterprise-grade UI automation frameworks using Selenium WebDriver with Page Object Model pattern, BDD implementation[...]
 
 - 📊 **[Performance Testing Suite](https://github.com/Alaaabdelmoneam)** — Advanced load and stress testing frameworks using Apache JMeter with performance analysis and reporting.
 
