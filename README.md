@@ -39,7 +39,7 @@
     <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="45" height="45"/>
   </a>
   <a href="https://cucumber.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cucumber/cucumber-original.svg" alt="Cucumber" width="45" height="45"/>
+    <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/cucumber/cucumber-original.svg](http://github.com/cucumber/cucumber-js/blob/HEAD/docs/images/logo.svg)" alt="Cucumber" width="45" height="45"/>
   </a>
   <a href="https://appium.io/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/appium/appium-original.svg" alt="Appium" width="45" height="45"/>
